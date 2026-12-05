@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/NightKasumi/webtoon-migrog/compare/v1.0.1...v1.0.2) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* delete example directory ([4f52d24](https://github.com/NightKasumi/webtoon-migrog/commit/4f52d248d719359f65f05b7f364789e397a4b37b))
+
 ## [1.0.1](https://github.com/NightKasumi/webtoon-migrog/compare/v1.0.0...v1.0.1) (2026-12-05)
 
 ### 🐛 Bug Fixes
