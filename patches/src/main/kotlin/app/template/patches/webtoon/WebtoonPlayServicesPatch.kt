@@ -45,4 +45,4 @@ val webtoonPlayServicesCheckPatch = patch(
         )
     }
 }
-// release
+// release 2
